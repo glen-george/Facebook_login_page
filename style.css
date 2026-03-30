@@ -1,0 +1,95 @@
+.container{
+ text-align: center;
+    
+ }
+          * {
+    box-sizing: border-box;   
+  }
+
+.fb-logo{
+    font-size: 25px;
+    font-weight:bold;
+    margin-bottom: 10px;
+      }
+
+    .inp-field{
+    width: 100%;
+    padding:12px;
+    margin-bottom: 12px;
+    border: 1px solid #e9eaec;
+    border-radius: 6px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.login-box{
+   
+    width: 380px;     
+}
+.log-in-btn{
+    width: 100%;
+    background-color: #1a74e4;
+    font-weight: bold;
+    padding:12px;
+    
+    border-radius: 6px;
+    color: #ffffff;
+    border: none;
+    font-size: 16px;
+    margin-bottom: 8px;
+    cursor: pointer;
+
+
+
+}
+.forgot{
+    font-weight: bold;
+    color: #1a74e4;
+    text-decoration: none;
+    font-size: 13px;
+
+}
+.Create-btn{
+    background-color: #30a24b;
+    border: none;
+    color: #ffffff;
+    width: 60%;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+
+.Continue-without-login{
+    margin-top: 30px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    color: #385898;
+    
+    
+    
+}
+
+.divide{
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    color: #96999e; 
+}
+
+
+.divide::before,
+.divide::after{
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #dddfe2;
+}
+
+
+
+
+
